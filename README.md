@@ -24,6 +24,17 @@ Thư mục [`images/`](images) chứa các ảnh minh hoạ dùng trong bản h�
 
 Xem đầy đủ các mục tại trang hướng dẫn hình ảnh ở trên.
 
+## Nội dung kho này
+
+| Mục | Tệp |
+|---|---|
+| Tải về, mã SHA-256, cách chạy | [TAI-VE.md](TAI-VE.md) |
+| Thông tin phiên bản và ghi chú phát hành | [PHIEN-BAN.md](PHIEN-BAN.md) · [phien-ban.json](phien-ban.json) |
+| Hướng dẫn sử dụng (Markdown) | [HUONG-DAN.md](HUONG-DAN.md) |
+| Ảnh giới thiệu và ảnh hướng dẫn | [`images/`](images) |
+| Thống kê lượt tải (số đếm tổng hợp) | [thong-ke-tai-ve.md](thong-ke-tai-ve.md) · [thong-ke-tai-ve.json](thong-ke-tai-ve.json) |
+
+
 ## Bản quyền
 
 © 2026 MEPOCAD. Bảo lưu mọi quyền. Tài liệu và ảnh được phép xem tại đây và trên mepocad.com; mọi việc sao chép hay dùng lại cần được MEPOCAD đồng ý bằng văn bản. Xem [LICENSE](LICENSE). Kho này không chứa phần mềm hay mã nguồn của MepoCAD.
@@ -39,6 +50,8 @@ MepoCAD is free 2D architectural CAD for Windows: a familiar ribbon and command 
 - Illustrated guide online: <https://mepocad.com/huong-dan-hinh-anh>
 - Text guide: <https://mepocad.com/huong-dan>
 - Contact: hi@mepocad.com
+
+Contents: [Download & SHA-256](TAI-VE.md) · [Version & release notes](PHIEN-BAN.md) ([json](phien-ban.json)) · [User guide](HUONG-DAN.md) · [Images](images) · [Download statistics](thong-ke-tai-ve.md) ([json](thong-ke-tai-ve.json)).
 
 The [`images/`](images) folder holds the screenshots used in the illustrated guide (taken from MepoCAD 3.6.10). The guide pages switch language on the website.
 
